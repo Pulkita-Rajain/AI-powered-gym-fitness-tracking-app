@@ -8,7 +8,7 @@
 
 ## 📐 Architecture Overview
 
-![Architecture Diagram](./architecture.png)
+![Architecture Diagram](./C:\Users\Lenovo\Downloads\ChatGPT Image May 17, 2026, 02_03_33 PM.png)
 
 The system is built on a **microservices architecture** with an API Gateway as the single entry point. All services communicate asynchronously via **RabbitMQ**, are discovered through **Eureka**, and are configured centrally via **Spring Cloud Config Server**.
 
