@@ -2,7 +2,6 @@
 
 > A production-grade, cloud-native microservices application that tracks your fitness activities and delivers personalized AI-powered workout suggestions using **Google Gemini**.
 
-> ⚠️ **Status**: Backend complete. Frontend and deployment in progress.
 
 ---
 
